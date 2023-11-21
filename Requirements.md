@@ -1,4 +1,3 @@
-![image](https://github.com/Good-Enough-Incorporated/TaskTok/assets/49409536/fc5e9f71-37fa-47b0-ae95-034ac9e55788)
 Here are the requirements that are within scope to be completed between Phase 1 and Phase 3. 
 
 Strike through = completed Phase 1
