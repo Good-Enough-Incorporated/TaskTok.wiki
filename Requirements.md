@@ -1,6 +1,5 @@
 # Project Requirements: Phase 1 to Phase 3
 
-_**Note**: Items with a strike-through have been completed in Phase 1._
 
 ## 1. User Authentication
 - Users should be able to register for an account using their email address.
